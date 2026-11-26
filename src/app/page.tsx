@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BrandMark } from "@/components/BrandMark";
 import { getAllPosts } from "@/lib/posts";
 import { getAllPhotos } from "@/lib/photos";
 
@@ -15,6 +16,7 @@ export default function Home() {
           <span className="dbx-term__current">/home/suzilu</span>
           <span className="dbx-term__cursor">&#x2588;</span>
         </nav>
+        <BrandMark />
       </header>
 
       {/* Hero */}

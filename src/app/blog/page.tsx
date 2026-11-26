@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BrandMark } from "@/components/BrandMark";
 import { getAllPosts } from "@/lib/posts";
 
 export default function BlogPage() {
@@ -14,6 +15,7 @@ export default function BlogPage() {
           <span className="dbx-term__current">writing</span>
           <span className="dbx-term__cursor">&#x2588;</span>
         </nav>
+        <BrandMark />
       </header>
 
       <header className="dbx-article-head">

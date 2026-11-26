@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BrandMark } from "@/components/BrandMark";
 import { getPhotoBySlug } from "@/lib/photos";
 import PhotoLightbox from "./photo-lightbox";
 
@@ -31,6 +32,7 @@ export default async function PhotoAlbumPage({
           <span className="dbx-term__current">{cleanSlug}</span>
           <span className="dbx-term__cursor">&#x2588;</span>
         </nav>
+        <BrandMark />
       </header>
 
       {/* Photo album */}

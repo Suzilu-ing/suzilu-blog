@@ -1,0 +1,16 @@
+<svg fill="#ffffff" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 256" width="740" height="256" role="img" aria-labelledby="title"><title>suzilu logo</title>
+  <title id="title">suzilu horizontal logo</title>
+  <g id="symbol">
+    <path fill="#ffffff" d="M 92 32 H 216 V 72 H 96 A 20 20 0 0 0 76 92 V 96 A 20 20 0 0 0 96 116 H 126 L 86 156 A 60 60 0 0 1 32 96 V 92 A 60 60 0 0 1 92 32 Z"/>
+    <path fill="#ffffff" d="M 164 224 H 40 V 184 H 160 A 20 20 0 0 0 180 164 V 160 A 20 20 0 0 0 160 140 H 130 L 170 100 A 60 60 0 0 1 224 160 V 164 A 60 60 0 0 1 164 224 Z"/>
+  </g>
+  <g id="wordmark" transform="translate(268, 12)" fill="#ffffff">
+    <path d="M 38 86 H 76 V 104 H 40 A 8 8 0 0 0 32 112 V 114 A 8 8 0 0 0 40 122 H 58 A 24 24 0 0 1 82 146 V 150 A 24 24 0 0 1 58 174 H 18 V 156 H 56 A 8 8 0 0 0 64 148 V 146 A 8 8 0 0 0 56 138 H 38 A 24 24 0 0 1 14 114 V 110 A 24 24 0 0 1 38 86 Z"/>
+    <path d="M 100 88 H 120 V 142 A 14 14 0 0 0 134 156 H 136 A 14 14 0 0 0 150 142 V 88 H 170 V 172 H 150 V 164 A 24 24 0 0 1 130 174 H 128 A 28 28 0 0 1 100 146 V 88 Z"/>
+    <path d="M 188 88 H 252 V 106 L 214 154 H 252 V 172 H 188 V 154 L 226 106 H 188 V 88 Z"/>
+    <rect x="272" y="54" width="20" height="20" rx="4" fill="#ffffff"/>
+    <rect x="272" y="88" width="20" height="84"/>
+    <rect x="312" y="52" width="20" height="120"/>
+    <path d="M 352 88 H 372 V 142 A 14 14 0 0 0 386 156 H 388 A 14 14 0 0 0 402 142 V 88 H 422 V 172 H 402 V 164 A 24 24 0 0 1 382 174 H 380 A 28 28 0 0 1 352 146 V 88 Z"/>
+  </g>
+</svg>

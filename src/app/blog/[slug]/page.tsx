@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BrandMark } from "@/components/BrandMark";
 import { getPostBySlug } from "@/lib/posts";
 
 export const dynamic = "force-dynamic";
@@ -35,6 +36,7 @@ export default async function BlogPostPage({
           <span className="dbx-term__current">.md</span>
           <span className="dbx-term__cursor">&#x2588;</span>
         </nav>
+        <BrandMark />
       </header>
 
       {/* Post header */}

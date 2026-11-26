@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">suzilu small-size mark</title>
+  <!-- Small-size cut (16-24px): slightly wider 24px diagonal gap for crisp rendering -->
+  <path fill="#000000" d="M 92 28 H 220 V 72 H 96 A 18 18 0 0 0 78 90 V 96 A 18 18 0 0 0 96 114 H 122 L 82 154 A 62 62 0 0 1 28 96 V 90 A 62 62 0 0 1 92 28 Z"/>
+  <path fill="#167a3f" d="M 164 228 H 36 V 184 H 160 A 18 18 0 0 0 178 166 V 160 A 18 18 0 0 0 160 142 H 134 L 174 102 A 62 62 0 0 1 228 160 V 166 A 62 62 0 0 1 164 228 Z"/>
+</svg>

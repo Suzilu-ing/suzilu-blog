@@ -105,9 +105,25 @@ a {
 /* ── Terminal top-bar ─────────────────────────── */
 
 .dbx-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--dbx-s-4);
   margin-bottom: var(--dbx-s-8);
   font-family: var(--dbx-font-mono);
   font-size: var(--dbx-text-sm);
+}
+
+.dbx-brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  color: var(--dbx-ink);
+  transition: opacity var(--dbx-speed-fast);
+}
+
+.dbx-brand:hover {
+  opacity: 0.72;
 }
 
 .dbx-term {

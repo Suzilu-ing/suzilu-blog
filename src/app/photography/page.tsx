@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BrandMark } from "@/components/BrandMark";
 import { getAllPhotos } from "@/lib/photos";
 
 export default function PhotographyPage() {
@@ -13,6 +14,7 @@ export default function PhotographyPage() {
           <span className="dbx-term__current">photos</span>
           <span className="dbx-term__cursor">&#x2588;</span>
         </nav>
+        <BrandMark />
       </header>
 
       <header className="dbx-article-head">
