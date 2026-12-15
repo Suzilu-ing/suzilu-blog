@@ -2,10 +2,12 @@ import Link from "next/link";
 import { BrandMark } from "@/components/BrandMark";
 import { getAllPosts } from "@/lib/posts";
 import { getAllPhotos } from "@/lib/photos";
+import { getAllMeals } from "@/lib/meals";
 
 export default function Home() {
   const posts = getAllPosts();
   const photos = getAllPhotos().slice(0, 4);
+  const meals = getAllMeals().slice(0, 3);
 
   return (
     <main className="dbx-page">
@@ -91,6 +93,40 @@ export default function Home() {
                 {photo.excerpt ? (
                   <p className="dbx-photo-card__excerpt">{photo.excerpt}</p>
                 ) : null}
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* Meals section */}
+      <section className="dbx-section">
+        <header className="dbx-section-head">
+          <Link href="/meals" className="dbx-section-head__name">Meals</Link>
+          <span className="dbx-section-head__line" />
+        </header>
+        <div className="dbx-meal-grid">
+          {meals.map((meal) => (
+            <Link
+              key={meal.slug}
+              href="/meals"
+              className="dbx-meal-card dbx-meal-card--link"
+            >
+              <div className="dbx-meal-card__img-wrap">
+                <img
+                  src={meal.thumbnail}
+                  alt={meal.title}
+                  className="dbx-meal-card__img"
+                  loading="lazy"
+                />
+              </div>
+              <div className="dbx-meal-card__info">
+                <div className="dbx-meal-card__meta">
+                  <span className="dbx-meal-card__title">{meal.title}</span>
+                  {meal.date ? (
+                    <time className="dbx-meal-card__date">{meal.date}</time>
+                  ) : null}
+                </div>
               </div>
             </Link>
           ))}

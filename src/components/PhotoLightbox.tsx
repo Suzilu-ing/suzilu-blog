@@ -78,10 +78,16 @@ export default function PhotoLightbox() {
     const handleClick = (event: MouseEvent) => {
       const target = event.target;
       if (!(target instanceof HTMLImageElement)) return;
-      if (!target.closest(".dbx-photo-hero, .dbx-post__body")) return;
+      if (
+        !target.closest(
+          ".dbx-photo-hero, .dbx-post__body, .dbx-meal-card__img-wrap",
+        )
+      ) {
+        return;
+      }
 
       setImage({
-        src: target.currentSrc || target.src,
+        src: target.dataset.fullSrc || target.currentSrc || target.src,
         alt: target.alt,
       });
       setZoomed(false);

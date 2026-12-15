@@ -402,6 +402,92 @@ a.dbx-section-head__name:hover {
   -webkit-line-clamp: 2;
 }
 
+/* ── Meal grid (1:1 table cards) ──────────────── */
+
+.dbx-meal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--dbx-s-10) var(--dbx-s-5);
+}
+
+.dbx-meal-card {
+  display: grid;
+  min-width: 0;
+  scroll-margin-top: var(--dbx-s-8);
+}
+
+.dbx-meal-card__img-wrap {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #f4f4f1;
+}
+
+.dbx-meal-card__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--dbx-speed);
+}
+
+.dbx-meal-card__img--zoomable {
+  cursor: zoom-in;
+}
+
+.dbx-meal-card:hover .dbx-meal-card__img {
+  transform: scale(1.02);
+}
+
+.dbx-meal-card__info {
+  display: grid;
+  gap: var(--dbx-s-2);
+  margin-top: var(--dbx-s-3);
+  padding-top: var(--dbx-s-3);
+  border-top: 1px solid var(--dbx-rule);
+}
+
+.dbx-meal-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--dbx-s-1) var(--dbx-s-3);
+}
+
+.dbx-meal-card__title {
+  margin: 0;
+  font-family: var(--dbx-font-mono);
+  font-size: var(--dbx-text-body);
+  font-weight: 500;
+  color: var(--dbx-ink);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  transition: color var(--dbx-speed-fast);
+}
+
+.dbx-meal-card--link:hover .dbx-meal-card__title {
+  color: var(--dbx-accent-ink);
+}
+
+.dbx-meal-card__date {
+  font-family: var(--dbx-font-mono);
+  font-size: var(--dbx-text-xs);
+  color: var(--dbx-ink-3);
+  white-space: nowrap;
+}
+
+.dbx-meal-card__note {
+  margin: 0;
+  font-family: var(--dbx-font-caption);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--dbx-ink-3);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
 /* ── Photo album hero image ───────────────────── */
 
 .dbx-photo-hero {
@@ -815,6 +901,11 @@ a.dbx-section-head__name:hover {
 
   .dbx-photo-card:nth-child(even) {
     margin-top: 0;
+  }
+
+  .dbx-meal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--dbx-s-8) var(--dbx-s-4);
   }
 
   .dbx-article-head {

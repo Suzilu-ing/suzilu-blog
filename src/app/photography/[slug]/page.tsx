@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BrandMark } from "@/components/BrandMark";
 import { getPhotoBySlug } from "@/lib/photos";
-import PhotoLightbox from "./photo-lightbox";
+import PhotoLightbox from "@/components/PhotoLightbox";
 
 export const dynamic = "force-dynamic";
 
